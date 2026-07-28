@@ -30,7 +30,7 @@ public class quickSorting {
 
         int pivot = arr[pivotidx];
 
-        
+
         int i=left;
         int j=right;
       
@@ -43,7 +43,7 @@ public class quickSorting {
             }
         //   if (i < pivotidx && j > pivotidx) {
             int temp2 = arr[i];
-            arr[i] = arr[j];
+            arr[i] = arr[j];                       // not complosary because already check
             arr[j] = temp2;
             
             i++;
