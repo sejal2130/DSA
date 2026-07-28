@@ -29,6 +29,8 @@ public class quickSorting {
       
 
         int pivot = arr[pivotidx];
+
+        
         int i=left;
         int j=right;
       
