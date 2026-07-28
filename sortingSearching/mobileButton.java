@@ -13,7 +13,7 @@ public class mobileButton {
         int curr = s.charAt(0) -'0';
         String currvalue = hk[curr];
 
-        for (int i = 0; i < 10; i++) {
+        for (int i = 0; i < currvalue.length(); i++) {
             best(hk, s.substring(1), currs+currvalue.charAt(i));
             
         }
