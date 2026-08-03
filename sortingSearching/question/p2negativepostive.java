@@ -1,4 +1,4 @@
-package sortingSearching;
+package sortingSearching.question;
 import java.util.Scanner;
 
 public class p2negativepostive {

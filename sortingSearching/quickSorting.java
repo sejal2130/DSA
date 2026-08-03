@@ -66,6 +66,8 @@ public class quickSorting {
         arr[i]=sc.nextInt();
        }
 
+
+       
        quickSorting b = new quickSorting();
        b.sort(arr, 0, n - 1);
 
